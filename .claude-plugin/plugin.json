@@ -1,0 +1,15 @@
+{
+  "name": "tsm-content-writer",
+  "version": "1.1.0",
+  "description": "Thinksurf Media house-style content writer: researches a topic and the client's site, then writes SEO-ready blogs, web pages, LinkedIn articles, press releases and PR features in the TSM voice, with an AI-tell scrub and a scripted QA gate.",
+  "author": {
+    "name": "Subhajit Ghosh"
+  },
+  "keywords": [
+    "content",
+    "seo",
+    "blog",
+    "copywriting",
+    "tsm"
+  ]
+}
